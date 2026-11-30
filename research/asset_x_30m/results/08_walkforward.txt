@@ -1,0 +1,12 @@
+SR  auto-select (25 cfg)       WF-OOS 2024Q3-2025Q4: ann=0.522 sharpe=1.45 maxdd=-0.231 n_tr=47 win=0.70 avg=162.6bp fees=0.047
+   chosen per quarter: [('2024-07-01', ('mom_336', 1.0, 0.5)), ('2024-10-01', ('mom_336', 1.0, 0.0)), ('2025-01-01', ('ema_96_336', 1.5, 0.5)), ('2025-04-01', ('mom_672', 2.0, 0.0)), ('2025-07-01', ('composite', 1.5, 0.0)), ('2025-10-01', ('mom_672', 2.0, 0.0))]
+   quarterly net %: {Period('2024Q3', 'Q-DEC'): 14.4, Period('2024Q4', 'Q-DEC'): 11.2, Period('2025Q1', 'Q-DEC'): 27.6, Period('2025Q2', 'Q-DEC'): 25.0, Period('2025Q3', 'Q-DEC'): -7.1, Period('2025Q4', 'Q-DEC'): 7.3}
+SR  fixed composite 1.5/0.5    WF-OOS 2024Q3-2025Q4: ann=0.599 sharpe=1.96 maxdd=-0.143 n_tr=31 win=0.84 avg=287.5bp fees=0.031
+   quarterly net %: {Period('2024Q3', 'Q-DEC'): 22.7, Period('2024Q4', 'Q-DEC'): 13.7, Period('2025Q1', 'Q-DEC'): 21.5, Period('2025Q2', 'Q-DEC'): 27.0, Period('2025Q3', 'Q-DEC'): -0.1, Period('2025Q4', 'Q-DEC'): 5.3}
+STF auto-select (36 cfg)       WF-OOS 2024Q3-2025Q4: ann=0.162 sharpe=1.30 maxdd=-0.182 n_tr=172 win=0.61 avg=14.0bp fees=0.172
+   chosen per quarter: [('2024-07-01', ('mom_8', 0.01, 1)), ('2024-10-01', ('mom_8', 0.01, 1)), ('2025-01-01', ('vwmom_8', 0.01, 4)), ('2025-04-01', ('vwmom_8', 0.01, 4)), ('2025-07-01', ('vwmom_8', 0.01, 2)), ('2025-10-01', ('mom_6', 0.005, 4))]
+   quarterly net %: {Period('2024Q3', 'Q-DEC'): 8.0, Period('2024Q4', 'Q-DEC'): -1.6, Period('2025Q1', 'Q-DEC'): 8.1, Period('2025Q2', 'Q-DEC'): -11.2, Period('2025Q3', 'Q-DEC'): 13.2, Period('2025Q4', 'Q-DEC'): 7.9}
+STF fixed vwmom_8 1% H4        WF-OOS 2024Q3-2025Q4: ann=0.187 sharpe=1.44 maxdd=-0.158 n_tr=116 win=0.59 avg=24.1bp fees=0.116
+   quarterly net %: {Period('2024Q3', 'Q-DEC'): 2.3, Period('2024Q4', 'Q-DEC'): 1.9, Period('2025Q1', 'Q-DEC'): 8.1, Period('2025Q2', 'Q-DEC'): -11.2, Period('2025Q3', 'Q-DEC'): 17.2, Period('2025Q4', 'Q-DEC'): 9.8}
+
+COMBINED auto WF-OOS: ann=0.686 sharpe=1.80 maxdd=-0.252

@@ -1,0 +1,13 @@
+2024 sig n=352 beta=-0.00050 t_HAC=-2.69  (naive t=-2.04)
+2024 ema96 n=352 beta=-0.00060 t_HAC=-2.47  (naive t=-1.92)
+2024 mom336 n=352 beta=-0.00500 t_HAC=-3.04  (naive t=-2.89)
+2024 mom672 n=352 beta=-0.00436 t_HAC=-2.53  (naive t=-2.36)
+2025 sig n=364 beta=-0.00042 t_HAC=-2.75  (naive t=-2.27)
+2025 ema96 n=364 beta=-0.00025 t_HAC=-1.15  (naive t=-0.99)
+2025 mom336 n=364 beta=-0.00087 t_HAC=-0.75  (naive t=-0.63)
+2025 mom672 n=364 beta=-0.00270 t_HAC=-2.22  (naive t=-1.89)
+ALL sig n=716 beta=-0.00045 t_HAC=-3.75  (naive t=-3.00)
+ALL ema96 n=716 beta=-0.00040 t_HAC=-2.40  (naive t=-2.02)
+ALL mom336 n=716 beta=-0.00261 t_HAC=-2.54  (naive t=-2.40)
+ALL mom672 n=716 beta=-0.00335 t_HAC=-3.29  (naive t=-2.95)
+number of separate tail episodes (10%): 44  by year: {2024: 20, 2025: 24}
