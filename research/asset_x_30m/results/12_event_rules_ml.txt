@@ -1,0 +1,47 @@
+### A) pre-registered rule from the trading research: fade extreme vwmom_8 / mom_8 (1% tails, thresholds from fit year)
+  vwmom_8  fit2024->test2025 dump->UP   n= 179 acc=0.5587 95%CI_low=0.483 EV/bet=+0.0335  p(acc>BE)=0.341
+  vwmom_8  fit2024->test2025 pump->DOWN n= 171 acc=0.5380 95%CI_low=0.460 EV/bet=-0.0047  p(acc>BE)=0.558
+  vwmom_8  fit2025->test2024 dump->UP   n= 165 acc=0.5515 95%CI_low=0.472 EV/bet=+0.0203  p(acc>BE)=0.420
+  vwmom_8  fit2025->test2024 pump->DOWN n= 178 acc=0.5393 95%CI_low=0.463 EV/bet=-0.0022  p(acc>BE)=0.544
+  mom_8    fit2024->test2025 dump->UP   n= 167 acc=0.5689 95%CI_low=0.490 EV/bet=+0.0524  p(acc>BE)=0.256
+  mom_8    fit2024->test2025 pump->DOWN n= 208 acc=0.4712 95%CI_low=0.402 EV/bet=-0.1284  p(acc>BE)=0.981
+  mom_8    fit2025->test2024 dump->UP   n= 188 acc=0.6170 95%CI_low=0.543 EV/bet=+0.1415  p(acc>BE)=0.021
+  mom_8    fit2025->test2024 pump->DOWN n= 149 acc=0.5973 95%CI_low=0.514 EV/bet=+0.1050  p(acc>BE)=0.095
+  mom_2    fit2024->test2025 dump->UP   n= 159 acc=0.6289 95%CI_low=0.549 EV/bet=+0.1635  p(acc>BE)=0.015
+  mom_2    fit2024->test2025 pump->DOWN n= 173 acc=0.5145 95%CI_low=0.437 EV/bet=-0.0483  p(acc>BE)=0.778
+  mom_2    fit2025->test2024 dump->UP   n= 188 acc=0.5851 95%CI_low=0.511 EV/bet=+0.0824  p(acc>BE)=0.124
+  mom_2    fit2025->test2024 pump->DOWN n= 175 acc=0.5029 95%CI_low=0.426 EV/bet=-0.0697  p(acc>BE)=0.859
+  mom_4    fit2024->test2025 dump->UP   n= 157 acc=0.5414 95%CI_low=0.460 EV/bet=+0.0016  p(acc>BE)=0.524
+  mom_4    fit2024->test2025 pump->DOWN n= 158 acc=0.4937 95%CI_low=0.413 EV/bet=-0.0867  p(acc>BE)=0.896
+  mom_4    fit2025->test2024 dump->UP   n= 193 acc=0.6062 95%CI_low=0.533 EV/bet=+0.1215  p(acc>BE)=0.039
+  mom_4    fit2025->test2024 pump->DOWN n= 195 acc=0.5538 95%CI_low=0.481 EV/bet=+0.0246  p(acc>BE)=0.382
+
+### B) ML: train on 2024, bet on 2025 only when model confidence is in the top-k% (k chosen a priori)
+  logit: train acc=0.5308  test acc (all bars)=0.4948
+     top 50.0% conf: train acc=0.5455 | test n= 9129 acc=0.4988 EV/bet=-0.0771
+     top 20.0% conf: train acc=0.5512 | test n= 4001 acc=0.4969 EV/bet=-0.0808
+     top 10.0% conf: train acc=0.5609 | test n= 2074 acc=0.5014 EV/bet=-0.0723
+     top  5.0% conf: train acc=0.5976 | test n= 1062 acc=0.5254 EV/bet=-0.0280
+     top  2.0% conf: train acc=0.6213 | test n=  446 acc=0.5224 EV/bet=-0.0335
+     top  1.0% conf: train acc=0.6391 | test n=  206 acc=0.4709 EV/bet=-0.1289
+  hgb: train acc=0.5281  test acc (all bars)=0.4955
+     top 50.0% conf: train acc=0.5527 | test n= 9479 acc=0.4920 EV/bet=-0.0897
+     top 20.0% conf: train acc=0.5810 | test n= 3454 acc=0.4922 EV/bet=-0.0895
+     top 10.0% conf: train acc=0.5836 | test n= 2277 acc=0.4862 EV/bet=-0.1006
+     top  5.0% conf: train acc=0.6231 | test n=  925 acc=0.4876 EV/bet=-0.0980
+     top  2.0% conf: train acc=0.6236 | test n=  902 acc=0.4856 EV/bet=-0.1017
+     top  1.0% conf: train acc=0.6821 | test n=  192 acc=0.5312 EV/bet=-0.0172
+
+### C) What a real edge would need: P(losing money over a year) for given accuracy and #bets (Monte Carlo)
+  acc=0.55 bets=  80: EV=  +1.4u  P(loss)=0.455  5%-quantile=-11.6u
+  acc=0.55 bets= 160: EV=  +2.8u  P(loss)=0.405  5%-quantile=-15.7u
+  acc=0.55 bets= 400: EV=  +7.0u  P(loss)=0.363  5%-quantile=-22.6u
+  acc=0.56 bets=  80: EV=  +2.9u  P(loss)=0.384  5%-quantile=-11.6u
+  acc=0.56 bets= 160: EV=  +5.8u  P(loss)=0.312  5%-quantile=-13.9u
+  acc=0.56 bets= 400: EV= +14.4u  P(loss)=0.225  5%-quantile=-15.2u
+  acc=0.58 bets=  80: EV=  +5.8u  P(loss)=0.253  5%-quantile=-7.9u
+  acc=0.58 bets= 160: EV= +11.7u  P(loss)=0.157  5%-quantile=-8.3u
+  acc=0.58 bets= 400: EV= +29.2u  P(loss)=0.059  5%-quantile=-0.4u
+  acc=0.60 bets=  80: EV=  +8.8u  P(loss)=0.152  5%-quantile=-4.1u
+  acc=0.60 bets= 160: EV= +17.6u  P(loss)=0.062  5%-quantile=-0.9u
+  acc=0.60 bets= 400: EV= +44.0u  P(loss)=0.009  5%-quantile=+14.4u

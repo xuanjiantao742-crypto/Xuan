@@ -1,0 +1,5 @@
+Union rule: bet UP on next bar if ANY of mom_2/mom_4/mom_8/vwmom_8 <= its 1% quantile of the fit year
+  fit2024->test2025: n=426 acc=0.5563 95%CI=[0.508,0.604] EV/bet=+0.0292 p(acc>BE)=0.273
+     total=+12.4u  maxDD=-18.9u  max losing streak=9
+  fit2025->test2024: n=493 acc=0.5517 95%CI=[0.507,0.596] EV/bet=+0.0207 p(acc>BE)=0.326
+     total=+10.2u  maxDD=-23.5u  max losing streak=7
